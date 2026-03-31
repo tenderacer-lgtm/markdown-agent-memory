@@ -1,0 +1,3 @@
+memory/logs/
+*.pyc
+__pycache__/
